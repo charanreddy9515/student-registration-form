@@ -1,0 +1,281 @@
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<style>
+th,td{
+    padding: 5px;
+}
+#btn{
+display: flex;
+    text-align: center;
+    justify-content: space-between;
+}
+</style>
+<body>
+    <form>
+    <h1>Student Registration Form</h1>
+    <table border="1" style="border-collapse: collapse;" width="100%">
+        <tr>
+            <th colspan="4">Personal Details</th>
+        </tr>
+        <tr>
+            <td>First Name</td>
+            <td style="padding: 5px;">
+                <input type="text">
+            </td>
+            <td> Last Name</td>
+            <td style="padding: 5px;">
+                <input type="text">
+            </td>
+        </tr>
+        <tr>
+            <td>Date of Birth</td>
+            <td>
+                <input type="date">
+            </td>
+            <td>Gender</td>
+            <td>
+                <input type="radio" name="gender">
+                <label for="gender">Male</label>
+                <input type="radio" name="gender">
+                <label for="gender">Female</label>
+                <input type="radio" name="gender">
+                <label for="gender">Other</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Nationality</td>
+            <td>
+                <input type="text">
+            </td>
+            <td>Aadhar / ID No.</td>
+            <td>
+                <input type="number">
+            </td>
+        </tr>
+
+    </table>
+    <br><br>
+    <table border="1" style="border-collapse: collapse;" width="100%">
+        <th colspan="4">Contact Details</th>
+        <tr>
+            <td>Email</td>
+            <td>
+                <input type="email" required-value="abc@gmail.com">
+            </td>
+            <td>Mobile Number</td>
+            <td>
+                <input type="number">
+            </td>
+        </tr>
+        <tr>
+            <td>Address Line 1</td>
+            <td colspan="3">
+                <input type="text" style=width:98%;>
+            </td>
+        </tr>
+        <tr>
+             <td>Address Line 2</td>
+            <td colspan="3">
+                <input type="text" style=width:98%;>
+            </td>
+        </tr>
+        <tr>
+            <td>City</td>
+            <td>
+                <input type="text">
+            </td>
+            <td>PIN CODE</td>
+            <td>
+                <input type="number">
+            </td>
+        </tr>
+        <tr>
+            <td>State</td>
+            <td>
+                <input type="text">
+            </td>
+            <td>Country</td>
+            <td>
+                <input type="text"  value="India" readonly>
+            </td>
+        </tr>
+    </table>
+    <br><br>
+    <table border="1" style="border-collapse: collapse;" width="100%">
+        <th colspan="4">Course Details</th>
+        <tr>
+            <td>Program Type</td>
+            <td>
+                <select name="" id="">
+                    <option value="">--select program--</option>
+                    <option value="">Full Time</option>
+                    <option value="">Part Time</option>
+                </select>
+            </td>
+            <td>Preffered Batch</td>
+            <td>
+                <select name="" id="">
+                    <option value="">--select time--</option>
+                    <option value="">online</option>
+                    <option value="">offline</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Course</td>
+            <td>
+                <select name="" id="">
+                    <option value="">--select course--</option>
+                    <option value="">JAVA</option>
+                    <option value="">.NET</option>
+                </select>
+            </td>
+            <td>Mode</td>
+            <td>
+                <input type="radio" name="mode">
+                <label for="mode">Classroom</label>
+                <input type="radio" name="mode">
+                <label for="mode">Online</label>
+                <input type="radio" name="mode">
+                <label for="mode">Hybrid</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Preffered Start Date</td>
+            <td>
+                <input type="date">
+            </td>
+            <td>Additional Modules</td>
+            <td>
+                <input type="checkbox">
+                <label for="">Aptitude</label>
+                <input type="checkbox">
+                <label for="">Soft Skills</label>
+                <input type="checkbox">
+                <label for="">Placement Assistance</label>
+            </td>
+        </tr>
+
+
+    </table>
+    <br><br>
+    <table border="1" style="border-collapse: collapse;" width="100%">
+        <th colspan="4">Education & Background</th>
+        <tr>
+            <td>Highest Qualification</td>
+            <td>
+                <select name="" id="">
+                    <option value="">10th</option>
+                    <option value="">12th</option>
+                    <option value="">Undergraduate</option>
+                    <option value="">Masters</option>
+                </select>
+            </td>
+            <td>Stream / Major</td>
+            <td>
+                <input type="text" placeholder="e.g.,CSE,ECE,B.Com">
+            </td>
+        </tr>
+        <tr>
+            <td>Work Experience (Years)</td>
+            <td>
+                <input type="number">
+            </td>
+            <td>Known Skills</td>
+            <td>
+                <input type="text" placeholder="e.g.,HTML,PYTHON">
+            </td>
+        </tr>
+    </table>
+    <br><br>
+    <table border="1" style="border-collapse: collapse;" width="100%">
+        <th colspan="4">Payment Details</th>
+        <tr>
+            <td>Fee Plan</td>
+            <td>
+                <select name="" id="">
+                    <option value="">Lump Sum</option>
+                    <option value="">Installment</option>
+                </select>
+            </td>
+            <td>Agreed Fee(&#8377)</td>
+            <td>
+                <input type="number">
+            </td>
+        </tr>
+        <tr>
+            <td>Payment Mode</td>
+            <td>
+                <select name="" id="">
+                    <option value="">Cash</option>
+                    <option value="">Card</option>
+                    <option value="">UPI</option>
+                </select>
+            </td>
+            <td>Txn/Ref No.</td>
+            <td>
+                <input type="number">
+            </td>
+        </tr>
+    </table>
+    <br><br>
+    <table border="1" style="border-collapse: collapse;" width="100%">
+        <th colspan="4">Documents</th>
+        <tr>
+            <td>Passport Photo</td>
+            <td>
+                <input type="file">
+            </td>
+            <td>ID Proof</td>
+            <td>
+                <input type="file">
+            </td>
+        </tr>
+    </table>
+    <br><br>
+    <table border="1" style="border-collapse: collapse;" width="100%">
+        <th>Terms & Declaration</th>
+        <tr>
+            <td>
+                <input type="checkbox">
+            <label for="">I here by declare that the information provided is true and I agree to the institute's trems, refund and contact policy.</label>
+            </td>
+        </tr>
+    </table>
+    <br><br>
+  <div id="btn">
+    <button type="reset">Clear Form</button>
+    <button type="submit">Submit Registration</button>
+  </div>
+  <hr>
+  <h1>Available Courses</h1>
+  <table border="1" style="border-collapse: collapse;" width="100%">
+    <th>Course</th>
+    <th>Duration</th>
+    <th>Approx. Fee(&#8377)</th>
+    <tr>
+       <td>Full-Stack Web (MERN)</td>
+       <td>6 months</td>
+       <td>45,000</td>
+    </tr>
+    <tr>
+        <td>Java + Spring Boot</td>
+        <td> 5 months</td>
+        <td>40,000</td>
+    </tr>
+    <tr>
+        <td>Data Science & ML</td>
+        <td> 6 months</td>
+        <td>60,000</td>
+    </tr>
+    <tr>
+        <td>Cloud & DevOps (AWS)</td>
+        <td> 4 months</td>
+        <td>55,000</td>
+    </tr>
+  </table>
+  </form>
+</body>
+</html>
